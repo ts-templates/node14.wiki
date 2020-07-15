@@ -4,4 +4,4 @@
 2. Replace template string with actual string
     - `{{name}}`: repository/package name
     - `{{description}}`: repository/package description
-3. Implement `src/index.ts`
+3. Implement `src/main.ts`
