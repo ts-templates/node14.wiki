@@ -1,3 +1,5 @@
+This is template repository for TypeScript project.
+
 ## How to use
 
 1. Create repository using template
